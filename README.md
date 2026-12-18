@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey there, I'm DonnaCocoa
 
-<!--
-**DonnaCocoa/DonnaCocoa** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+ML engineer. Open source believer.
 
-Here are some ideas to get you started:
+**What do you do outside of code?**
+Loves traveling and films. Always up for a good book recommendation.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**What do you do?**
+I'm a ML engineer. Writing software, learning in public. Based in Bilbao Spain.
+
+**What do you work with?**
+JavaScript & React, Python & PyTorch, C++, Go, Perl, JavaScript.
+
+**What are you interested in?**
+Mostly self-hosting and open source.
+
+**Which languages do you speak?**
+Native Swedish, conversational Thai.
+
+_Thanks for stopping by!_
